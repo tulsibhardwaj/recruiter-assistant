@@ -1,0 +1,7 @@
+Subject: Application for {role}
+Hello,
+
+I saw your post for a {role}. Please share the job details.
+
+Regards,
+[Your Name]
